@@ -1,0 +1,19 @@
+const noblox = require('noblox.js');
+
+async function joinPrivateServer() {
+  const cookie = "WARNING:-DO-NOT-SHARE-THIS.-Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.|_CAEaAhACIhsKBGR1aWQSEzMwNjcxMzk4NTE4NDY0MTU5OTYOAQ.tjWUMhVvcYTbNNeMResNeN4IRrJBq_AssJGnSVdaXdo5AOVrtb3coBphHiXm5bHUvuXI8MqOLtveX1gnrRf3IrSvUjfvHcxBlzxxBBJiyUcauPZCaARnl60NsFvSjxDo0mzatyM809GZChJE3ZJ5oZ4v5X_YeiOID20oCfHML7sXpkB0tp-TQ6WUr-sFLaHshpry5ZStjr11_sfPEInTMuxRmi-Q_LRHI054BR5ND8R3ApFqJ1POpVGINno9M-3Xbvlrsu5EnuDE99n6zMrNtnMCnM8-6KeUYRPcmVTuWqGlJucKgvCy1GAaUPImEYMeDSusgejyK0DWt7J1JNmnfY_043URPR0YVfehz2UuaOXK2WdiqQB6qAkKHT3HnPv1FH96uWTHHvOcynRxl6sumV_pK4pikjZJmzXPvjepsd40SHegFD41q4i6PfqhS07vkadHe57JuJKzLq7vs4lr0zsB51JGt3R4N5JNgPvfr97dpW7p-yrbwvxk3aLcygM4BI8uSDXM80ccWDdUwY3nPOEOHdwLKSnj0hXWR40E_4MAszCFPU04e3ns1eQSDL7hLMmZFDV8GCL51Yw77jFntBT1DwnyNvauRXgtW-0XU2tbEmo5-ks4PruoPuHqyL4XqsudsXZ7dKiMwgrz9EirepMwqaYwT48-MeSY1d317KG8KDTYr3Kug9Yo4UbyB7TF_IJTwZS24BVOFcGZinBu0U02gpRUB1n4VSrFvMKS2NDbCk-B_KGmKeUV1VikBGddIYI_POGH00A17TcilH_1BylgPo63JQGL9OJ_bCdl3zEuj9yyGywBUwGbacZn7M5eWd5N6kHEohVYBX2D7RvHTYr3Kug9Yo4UbyB7TF_IJTWZS24BVOFcGZinBu0U02gpRUB1n4VSrFvMKS2NDbCk-B_KGmKeUV1VikBGddIYI_POGH00A17TcilH_1BylgPo63JQGL9OJ_bCdl3zEuj9yyGywBUwGbacZn7M5eWd5N6kHEohVYBX2D7RvHs4g9suVR5QkUAWntl_Ssdkmi5pfxvThZodwWV7KXSBxTCRfhANI5mSahOb2g5vc93yya6tAkt6c6BLypg8jIFcqX0VS_j_0zPp6wGLYp8eKOyW5i39XiGSXHbZIkA7el2W9FjLRVv37eqiiMXQEBS5jg8NIMCmkayTkIW-erUOPTUz23fpkW_wXfTWITIRKG-CSIDU75BM0zR2MSYM7GtGWyQfCwbGJP_J_2DXPCeflUb-HCRgF140qh71C30feKubCX3NVINWhH1YYuyPvrymHV6F5HCQIHbo_tDwH0_DMP2ymJQ"; // Use the cleaned version above
+
+  await noblox.setCookie(cookie);
+
+  const privateServerLinkCode = "4a0e86a0c8c6134bb9ded48dda0e56d9";
+
+  try {
+    const result = await noblox.joinGame(undefined, privateServerLinkCode);
+    console.log("Joined private server successfully!");
+    console.log(result);
+  } catch (err) {
+    console.error("Failed to join:", err);
+  }
+}
+
+joinPrivateServer();
